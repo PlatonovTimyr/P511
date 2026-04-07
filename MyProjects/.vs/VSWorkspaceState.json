@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\MainApp",
+    "\\MainApp\\MySolution",
+    "\\MainApp\\MySolution\\MainApp",
+    "\\SubProject1",
+    "\\SubProject1\\SubProgram1",
+    "\\SubProject1\\SubProgram1\\SubProgram1",
+    "\\SubProject2",
+    "\\SubProject2\\SubProject2",
+    "\\SubProject2\\SubProject2\\SubProject2"
+  ],
+  "SelectedNode": "\\SubProject2\\SubProject2\\SubProject2\\SubProject2.csproj",
+  "PreviewInSolutionExplorer": false
+}

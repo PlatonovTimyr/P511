@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\\u041F511\\MyProjects\\MainApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB9679B-091F-4CA6-9E45-5E2133B5CFF7}|MainApp\\MainApp.csproj|z:\\\u043F511\\myprojects\\mainapp\\mainapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB9679B-091F-4CA6-9E45-5E2133B5CFF7}|MainApp\\MainApp.csproj|solutionrelative:mainapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB9679B-091F-4CA6-9E45-5E2133B5CFF7}|MainApp\\MainApp.csproj|z:\\\u043F511\\myprojects\\mainapp\\mainapp\\logmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB9679B-091F-4CA6-9E45-5E2133B5CFF7}|MainApp\\MainApp.csproj|solutionrelative:mainapp\\logmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogManager.cs",
+              "DocumentMoniker": "Z:\\\u041F511\\MyProjects\\MainApp\\MainApp\\LogManager.cs",
+              "RelativeDocumentMoniker": "MainApp\\LogManager.cs",
+              "ToolTip": "Z:\\\u041F511\\MyProjects\\MainApp\\MainApp\\LogManager.cs",
+              "RelativeToolTip": "MainApp\\LogManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:54:37.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\\u041F511\\MyProjects\\MainApp\\MainApp\\Program.cs",
+              "RelativeDocumentMoniker": "MainApp\\Program.cs",
+              "ToolTip": "Z:\\\u041F511\\MyProjects\\MainApp\\MainApp\\Program.cs",
+              "RelativeToolTip": "MainApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:53:44.165Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

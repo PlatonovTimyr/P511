@@ -1,0 +1,4 @@
+Z:\П511\MyProjects\SubProject1\SubProgram1\SubProgram1\obj\Debug\net8.0\SubProgram1.GeneratedMSBuildEditorConfig.editorconfig
+Z:\П511\MyProjects\SubProject1\SubProgram1\SubProgram1\obj\Debug\net8.0\SubProgram1.AssemblyInfoInputs.cache
+Z:\П511\MyProjects\SubProject1\SubProgram1\SubProgram1\obj\Debug\net8.0\SubProgram1.AssemblyInfo.cs
+Z:\П511\MyProjects\SubProject1\SubProgram1\SubProgram1\obj\Debug\net8.0\SubProgram1.csproj.CoreCompileInputs.cache

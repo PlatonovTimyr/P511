@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Z:\\\u041F511\\MyProjects\\SubProject2\\SubProject2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3E96C53-FDE7-4BA4-A1B3-1DDE62934845}|SubProject2\\SubProject2.csproj|z:\\\u043F511\\myprojects\\subproject2\\subproject2\\subproject2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3E96C53-FDE7-4BA4-A1B3-1DDE62934845}|SubProject2\\SubProject2.csproj|solutionrelative:subproject2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Z:\\\u041F511\\MyProjects\\SubProject2\\SubProject2\\SubProject2\\Program.cs",
+              "RelativeDocumentMoniker": "SubProject2\\Program.cs",
+              "ToolTip": "Z:\\\u041F511\\MyProjects\\SubProject2\\SubProject2\\SubProject2\\Program.cs",
+              "RelativeToolTip": "SubProject2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T14:14:59.686Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

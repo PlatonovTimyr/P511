@@ -1,0 +1,14 @@
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\obj\Debug\net8.0\MainApp.GeneratedMSBuildEditorConfig.editorconfig
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\obj\Debug\net8.0\MainApp.AssemblyInfoInputs.cache
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\obj\Debug\net8.0\MainApp.AssemblyInfo.cs
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\obj\Debug\net8.0\MainApp.csproj.CoreCompileInputs.cache
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\bin\Debug\net8.0\MainApp.exe
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\bin\Debug\net8.0\MainApp.deps.json
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\bin\Debug\net8.0\MainApp.runtimeconfig.json
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\bin\Debug\net8.0\MainApp.dll
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\bin\Debug\net8.0\MainApp.pdb
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\obj\Debug\net8.0\MainApp.dll
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\obj\Debug\net8.0\refint\MainApp.dll
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\obj\Debug\net8.0\MainApp.pdb
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\obj\Debug\net8.0\MainApp.genruntimeconfig.cache
+Z:\П511\MyProjects\MainApp\MySolution\MainApp\obj\Debug\net8.0\ref\MainApp.dll
