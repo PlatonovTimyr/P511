@@ -5,6 +5,4 @@
 !.gitignore
 !src/
 !docs/
-!tests/
-!*.csproj
 !README.md
